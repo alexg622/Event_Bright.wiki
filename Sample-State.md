@@ -1,5 +1,4 @@
-<div>
-  <h3>
+```javascript 
     {
       entities: {
         events: {
@@ -46,5 +45,4 @@
       },
       session: { id: 57 }
     }
-  </h3>
-</div>
+```

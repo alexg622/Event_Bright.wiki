@@ -1,10 +1,17 @@
 {
+<br>
   entities: {
+<br>
     events: {
+<br>
       1: {
+<br>
         id: 1,
+<br>
         title: "Sundaze",
+<br>
         category_id: 11,
+<br>
         tickets: 12,
         date: "Sunday, June 10, 2018",
         time: "2:30PM-8PM",

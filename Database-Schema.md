@@ -54,6 +54,11 @@
       <td>string</td>
       <td>not null</td>
     </tr>
+    <tr>
+      <td>image_url</td>
+      <td>string</td>
+      <td>not null</td>
+    </tr>
   </table>
 
   <h1>Events</h1>

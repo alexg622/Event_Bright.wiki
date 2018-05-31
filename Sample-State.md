@@ -1,5 +1,5 @@
 <div>
-  <p style type="text/css">
+  <h3>
     {
       entities: {
         events: {
@@ -46,5 +46,5 @@
       },
       session: { id: 57 }
     }
-  </p>
+  </h3>
 </div>

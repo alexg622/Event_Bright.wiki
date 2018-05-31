@@ -33,7 +33,8 @@
         categories: {
           11: {
             type: "Music Festival",
-            events: 69
+            events: 69,
+            image_url: "thisisanimageurl.url"
           }
         }
       },

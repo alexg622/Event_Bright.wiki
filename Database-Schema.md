@@ -69,6 +69,11 @@
       <td>not null</td>
     </tr>
     <tr>
+      <td>img_url</td>
+      <td>string</td>
+      <td>not null</td>
+    </tr>
+    <tr>
       <td>category_id</td>
       <td>integer</td>
       <td>not null, add index</td>

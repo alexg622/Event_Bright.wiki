@@ -1,5 +1,5 @@
 <div>
-  <p>
+  <p style type="text/css">
     {
       entities: {
         events: {

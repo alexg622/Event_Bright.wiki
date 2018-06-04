@@ -34,7 +34,7 @@
 <br>
 <h1>Frontend Routes</h1>
 <ul>
-  <li>/ -All events and all categories</li>
+  <li>/ - Home page with events and all categories</li>
   <li>/login</li>
   <li>/signup</li>
   <li>/events/:id</li>

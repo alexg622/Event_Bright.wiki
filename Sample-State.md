@@ -1,4 +1,4 @@
-```javascript 
+```javascript
     {
       entities: {
         events: {
@@ -8,9 +8,12 @@
             categoryId: 11,
             tickets: 12,
             date: "Sunday, June 10, 2018",
-            time: "2:30PM-8PM",
+            starTime: "2:30PM",
+            endTime: "8PM"
             details: "dj, drinks, music",
-            location: "55 folsom, San Francisco, CA 95510",
+            address: "55 folsom",
+            city: "San Francisco",
+            zipcode: "94155"
             price: 150,
             imgUrl: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
           }

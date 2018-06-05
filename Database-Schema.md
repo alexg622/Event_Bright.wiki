@@ -17,6 +17,16 @@
       <td>null: false, add index, unique: true</td>
     </tr>
     <tr>
+      <td>first_name</td>
+      <td>string</td>
+      <td>null: false</td>
+    </tr>
+    <tr>
+      <td>last_name</td>
+      <td>string</td>
+      <td>null: false</td>
+    </tr>
+    <tr>
       <td>password_digest</td>
       <td>string</td>
       <td>null: false</td>

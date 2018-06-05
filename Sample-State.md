@@ -6,6 +6,7 @@
             id: 1,
             title: "Sundaze",
             categoryId: 11,
+            userId: 11,
             tickets: 12,
             date: "Sunday, June 10, 2018",
             starTime: "2:30PM",

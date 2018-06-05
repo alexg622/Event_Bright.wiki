@@ -12,7 +12,7 @@
 <br>
 <h1>2. Hosting on Heroku (06/07/2018, 1 day)</h1>
 <br>
-<h1>Categories (06/09/2018, 2 days)</h1>
+
 <ul>
   <li>Users can browse categories for events</li>
 </ul>

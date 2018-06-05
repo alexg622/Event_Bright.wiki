@@ -14,7 +14,7 @@
     <tr>
       <td>email</td>
       <td>string</td>
-      <td>null: false, add index unique: true</td>
+      <td>null: false, add index, unique: true</td>
     </tr>
     <tr>
       <td>password_digest</td>
@@ -24,7 +24,7 @@
     <tr>
       <td>session_token</td>
       <td>string</td>
-      <td>null: false, add index unique: true</td>
+      <td>null: false, add index, unique: true</td>
     </tr>
     <tr>
       <td>updated_at</td>

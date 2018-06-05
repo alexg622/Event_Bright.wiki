@@ -25,8 +25,8 @@
   </ul>
 <h2>Tickets</h2>
   <ul>
-    <li>POST /api/events/:event_id/tickets/:id</li>
-    <li>DELETE /api/events/:event_id/tickets/:id</li>
+    <li>POST /api/events/:event_id/tickets</li>
+    <li>DELETE /api/tickets/:id</li>
   </ul>
 <br>
 <br>

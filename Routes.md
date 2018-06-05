@@ -7,6 +7,7 @@
 <br>
 <h2>Users</h2>
 <ul>
+  <li>GET /api/users - get all users</li>
   <li>POST /api/users - signs up user</li>
 </ul>
 <h2>Session</h2>

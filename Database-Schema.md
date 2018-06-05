@@ -187,6 +187,11 @@
       <td>null: false</td>
     </tr>
     <tr>
+      <td>user_id</td>
+      <td>integer</td>
+      <td>null: false, add index, foreign key</td>
+    </tr>
+    <tr>
       <td>updated_at</td>
       <td>datetime</td>
       <td>null: false</td>
@@ -200,5 +205,7 @@
   <ul>
     <li>category_id references category</li>
     <li>index on category_id</li>
+    <li>user_id references the user that created the event</li>
+    <li>index on user_id</li>
   </ul>
 </div>

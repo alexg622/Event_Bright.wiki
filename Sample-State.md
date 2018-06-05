@@ -23,19 +23,21 @@
           11: {
             id: 11,
             email: "mail@mail.com",
-            password_digest: "password",
-            sessionToken: "3kl;kdjjfeioaj9",
+            firstName: "Alex",
+            lastName: "Gonzalez"
             tickets: 2,
             events: 5
           }
         }
         tickets: {
           11: {
+            id: 11,
             eventId: 1,
             userId: 11
           }
         categories: {
           11: {
+            id: 11,
             type: "Music Festival",
             events: 69,
             imageUrl: "thisisanimageurl.url"

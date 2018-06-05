@@ -7,7 +7,7 @@
 <br>
 <h2>Users</h2>
 <ul>
-  <li>GET /api/users - gets users information</li>
+  <li>GET /api/users/:id - gets users information</li>
   <li>POST /api/users - signs up user</li>
 </ul>
 <h2>Session</h2>
@@ -37,7 +37,8 @@
   <li>/ - Home page with events and all categories</li>
   <li>/login</li>
   <li>/signup</li>
+  <li>/users/:id</li>
   <li>/events/:id</li>
   <li>/categories</li>
-  <li>/categories/:category_id/events</li>
+  <li>/categories/:id</li>
 </ul>

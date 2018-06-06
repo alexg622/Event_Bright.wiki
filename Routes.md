@@ -18,6 +18,9 @@
 <h2>Events</h2>
   <ul>
     <li>GET /api/events - Gets events</li>
+    <li>POST /api/events - Creates an event</li>
+    <li>DELETE /api/events/:id - Deletes an event</li>
+    <li>PATCH /api/events/:id - Updates and event</li>
   </ul>
 <h2>Categores</h2>
   <ul>
@@ -29,7 +32,16 @@
     <li>DELETE /api/tickets/:id</li>
   </ul>
 <br>
+<h1>Bookmarks</h1>
+<ul>
+  <li>POST /api/events/:event_id/bookmarks - bookmark event for user</li>
+  <li>DELETE /api/bookmarks/:id - remove bookmark</li>
+</ul>
 <br>
+<h1>Tags</h1>
+<ul>
+  <li>POST /api/events/:event_id/tags - Creates a category for an event and event for a category</li>
+</ul>
 <h1>Frontend Routes</h1>
 <ul>
   <li>/ - Home page with events and all categories</li>

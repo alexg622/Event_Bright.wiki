@@ -4,7 +4,7 @@
 </ul>
 
 <h1>API Endpoints</h1>
-<br>
+
 <h2>Users</h2>
 <ul>
   <li>GET /api/users - get all users</li>
@@ -31,17 +31,16 @@
     <li>POST /api/events/:event_id/tickets</li>
     <li>DELETE /api/tickets/:id</li>
   </ul>
-<br>
-<h1>Bookmarks</h1>
+<h2>Bookmarks</h2>
 <ul>
   <li>POST /api/events/:event_id/bookmarks - bookmark event for user</li>
   <li>DELETE /api/bookmarks/:id - remove bookmark</li>
 </ul>
-<br>
-<h1>Tags</h1>
+<h2>Tags</h2>
 <ul>
   <li>POST /api/events/:event_id/tags - Creates a category for an event and event for a category</li>
 </ul>
+
 <h1>Frontend Routes</h1>
 <ul>
   <li>/ - Home page with events and all categories</li>

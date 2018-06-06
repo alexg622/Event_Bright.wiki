@@ -5,12 +5,11 @@
           1: {
             id: 1,
             title: "Sundaze",
-            categoryId: 11,
+            categories: 23, 
             userId: 11,
             tickets: 12,
-            date: "Sunday, June 10, 2018",
-            starTime: "2:30PM",
-            endTime: "8PM"
+            starTime: "March 5, Tuesday, 2:30PM",
+            endTime: "March 5, Tuesday, 8PM"
             details: "dj, drinks, music",
             address: "55 folsom",
             city: "San Francisco",
@@ -27,6 +26,20 @@
             lastName: "Gonzalez"
             tickets: 2,
             events: 5
+          }
+        }
+        bookmarks: {
+          33: {
+            id: 33, 
+            user_id: 11, 
+            event_id: 1
+          }
+        }
+        tags: {
+          42: {
+            id: 42, 
+            event_id: 1, 
+            category_id: 11
           }
         }
         tickets: {

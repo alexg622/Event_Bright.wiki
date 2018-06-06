@@ -1,6 +1,6 @@
 EventBrite is an EventBrite clone that allows users to browse events and book tickets to those events</p>
 
-## 1. User Auth (06/07/2018, 2 days)</h1>
+<h1>1. User Auth (06/07/2018, 2 days)</h1>
 
 - User can sign in
 - User can sign out

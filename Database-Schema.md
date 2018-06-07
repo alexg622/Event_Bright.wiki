@@ -2,12 +2,12 @@
 ## `Users` 
 | column name     | data type | details                              |
 |-----------------|-----------|--------------------------------------|
-| `id`              | integer   | null: false, add index, unique: true |
+| `id`              | integer   | null: false |
 | `email`           | string    | null: false, add index, unique: true |
 | `first_name`      | string    | null: false                          |
 | `last_name`       | string    | null: false                          |
 | `password_digest` | string    | null: false                          |
-| `session_toke`    | string    | null: false, add index, unique: true |
+| `session_token`    | string    | null: false, add index, unique: true |
 | `updated_at`      | datetime  | null: false                          |
 | `created_at`      | datetime  | null: false                          |
 |                 |           |                                      |

@@ -12,8 +12,8 @@
 </ul>
 <h2>Session</h2>
   <ul>
-    <li>POST /api/sessions - Logs in user</li>
-    <li>DELETE /api/sessions - Logs out user</li>
+    <li>POST /api/session - Logs in user</li>
+    <li>DELETE /api/session - Logs out user</li>
   </ul>
 <h2>Events</h2>
   <ul>
@@ -25,6 +25,7 @@
 <h2>Categores</h2>
   <ul>
     <li>GET /api/categories - Gets categories</li>
+    <li>GET /api/categories/:id - Gets all events for that category</li>
   </ul>
 <h2>Tickets</h2>
   <ul>

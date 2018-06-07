@@ -31,15 +31,15 @@
         bookmarks: {
           33: {
             id: 33, 
-            user_id: 11, 
+            useId: 11, 
             event_id: 1
           }
         }
         tags: {
           42: {
             id: 42, 
-            event_id: 1, 
-            category_id: 11
+            eventId: 1, 
+            categoryId: 11
           }
         }
         tickets: {

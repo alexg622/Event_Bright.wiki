@@ -25,14 +25,14 @@ EventBrite is an EventBrite clone that allows users to browse events and book ti
   <li>Users can browse categories for events</li>
 </ul>
 <br>
-<h1>5. Bookmark events (06/13/2018), 1 day</h1>
-<ul>
-  <li>Users can bookmark events</li>
-</ul>
-<br>
 <h1>6. Tickets (06/14/2018, 0.5 days)</h1>
 <ul>
   <li>Logged in users can purchase tickets to an event</li>
+</ul>
+<br>
+<h1>5. Bookmark events (06/13/2018), 1 day</h1>
+<ul>
+  <li>Users can bookmark events</li>
 </ul>
 <br>
 <h1>7. Production README (06/14/2018), 0.5 days</h1>

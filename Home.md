@@ -2,7 +2,7 @@
 <br>
 <h1>EventBrite design document</h1>
 <br>
-<a href="www.www.www.com">EventBrite Live</a>
+<a href="https://eventsbrite.herokuapp.com/#/">EventBrite Live</a>
 <br>
 <br>
 <ul>
